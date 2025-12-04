@@ -209,7 +209,7 @@ def draw_bboxes(image, image_filename, ocr_results, meta):
         x_start, y_start = int(x1 * w), int(y1 * h)
         x_end, y_end = int(x2 * w), int(y2 * h)
 
-        draw.rectangle([x_start, y_start, x_end, y_end], outline="yellow", width=2)
-        draw.text((x_start, y_start - 20), text, fill="blue", font=font)
+        draw.rectangle([x_start, y_start, x_end, y_end], outline="green", width=2)
+        draw.text((x_start, y_start - 20), text, fill="green", font=font)
 
     image.save(save_path)

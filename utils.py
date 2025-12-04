@@ -72,7 +72,7 @@ def save_result(image, prompt, parsed_answer, meta):
     # Save result as JSON file
     # Extract filename without extension
     image_filename = Path(image.filename).stem
-    result_dir = Path(os.path.join(meta, "result", ))
+    result_dir = Path(os.path.join(meta, "result"))
     result_dir.mkdir(exist_ok=True)
 
     json_filename = f"{prompt}_{image_filename}.json"
